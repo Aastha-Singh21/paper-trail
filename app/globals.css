@@ -1,0 +1,8 @@
+body { font-family: system-ui, sans-serif; max-width: 60rem; margin: auto; padding: 1rem; color: #172b3a; background: #fff; }
+nav, form { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; margin-bottom: 1rem; }
+table { border-collapse: collapse; width: 100%; }
+td, th { border-bottom: 1px solid #ccd6dd; padding: .5rem; text-align: left; }
+.scroll { overflow-x: auto; }
+.Late { color: #b00020; font-weight: 600; }
+.At { color: #8a5300; font-weight: 600; }
+input, select, button { font: inherit; padding: .4rem .6rem; }
